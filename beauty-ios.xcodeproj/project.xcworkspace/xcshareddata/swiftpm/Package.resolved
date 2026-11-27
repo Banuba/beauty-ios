@@ -1,21 +1,22 @@
 {
+  "originHash" : "bfd1486adadf9800c0a970afdbae428b4c79af60aadc43c51c6c8368c987ba3d",
   "pins" : [
     {
       "identity" : "banubasdk",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/sdk-banuba/BanubaSdk",
       "state" : {
-        "branch" : "master",
-        "revision" : "f74932a8328452e257b3dadbbbcdd51714991ff8"
+        "revision" : "7ac7ccf2fc30c77838cb1dee80fb6633f71233bf",
+        "version" : "1.18.7"
       }
     },
     {
-      "identity" : "bnbacneeyebagsremoval",
+      "identity" : "bnbacne",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/sdk-banuba/BNBAcneEyebagsRemoval.git",
+      "location" : "https://github.com/sdk-banuba/BNBAcne.git",
       "state" : {
-        "revision" : "112a27e5c94f00f66631eef83c11bdbbbde71f46",
-        "version" : "1.9.1-69-g431d04ab4a"
+        "revision" : "2963a9c55ce16f076d2b16a60b55a49e8d216fc0",
+        "version" : "1.18.7"
       }
     },
     {
@@ -23,17 +24,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/sdk-banuba/BNBBackground.git",
       "state" : {
-        "revision" : "ca5cbc8f826ca921111177d84f64ab70396c165b",
-        "version" : "1.9.1-69-g431d04ab4a"
-      }
-    },
-    {
-      "identity" : "bnbbody",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/sdk-banuba/BNBBody.git",
-      "state" : {
-        "revision" : "4dca26956667ea2cea13f6cc2fa49a67c619f341",
-        "version" : "1.9.1-69-g431d04ab4a"
+        "revision" : "5b8b64dd1da007a040cda4cd622ab2cfab1f6bd7",
+        "version" : "1.18.7"
       }
     },
     {
@@ -41,8 +33,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/sdk-banuba/BNBEffectPlayer.git",
       "state" : {
-        "revision" : "ac82b2e2fb0838594bada8f1dfd8dd1e27a3056b",
-        "version" : "1.9.1-69-g431d04ab4a"
+        "revision" : "e3d19fc6dc7da0f57221329eeb090ef187ac8f9e",
+        "version" : "1.18.7"
       }
     },
     {
@@ -50,17 +42,17 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/sdk-banuba/BNBEyes.git",
       "state" : {
-        "revision" : "00cf00e6c9265b5f685c17b1c0cf59a39b9e182c",
-        "version" : "1.9.1-69-g431d04ab4a"
+        "revision" : "5f0fb2368bd93a53a429472768f0b50a4ea93395",
+        "version" : "1.18.7"
       }
     },
     {
-      "identity" : "bnbfacematch",
+      "identity" : "bnbfaceattributes",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/sdk-banuba/BNBFaceMatch.git",
+      "location" : "https://github.com/sdk-banuba/BNBFaceAttributes.git",
       "state" : {
-        "revision" : "14cb64b383a7105eaafd2c271b0d9399c6a39653",
-        "version" : "1.9.1-69-g431d04ab4a"
+        "revision" : "be4456c2a4d955cfc90ceaa4f671c4b8e92d48b8",
+        "version" : "1.18.7"
       }
     },
     {
@@ -68,17 +60,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/sdk-banuba/BNBFaceTracker.git",
       "state" : {
-        "revision" : "93b14370d6e03ca826a23a5dd2002c46a57cd3f7",
-        "version" : "1.9.1-69-g431d04ab4a"
-      }
-    },
-    {
-      "identity" : "bnbfacetrackerlite",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/sdk-banuba/BNBFaceTrackerLite.git",
-      "state" : {
-        "revision" : "a6ea28d9546637284b0eb9b15f5d0f3783740d2a",
-        "version" : "1.9.1-69-g431d04ab4a"
+        "revision" : "4f9aa9c066a086d51d54997f3cd63dab6f038ba6",
+        "version" : "1.18.7"
       }
     },
     {
@@ -86,8 +69,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/sdk-banuba/BNBHair.git",
       "state" : {
-        "revision" : "6240be8b5b39b162e36c57feba5adf4875f00d47",
-        "version" : "1.9.1-69-g431d04ab4a"
+        "revision" : "024123f3b47890ded1aa251698c6e6b5f6b07234",
+        "version" : "1.18.7"
       }
     },
     {
@@ -95,8 +78,17 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/sdk-banuba/BNBHands.git",
       "state" : {
-        "revision" : "4250f40a0876891ce5b110bc5553da081cfcbc59",
-        "version" : "1.9.1-69-g431d04ab4a"
+        "revision" : "782ba70d5b4298686fde513fbcc02b47f5192bf4",
+        "version" : "1.18.7"
+      }
+    },
+    {
+      "identity" : "bnblightsourcedetector",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/sdk-banuba/BNBLightSourceDetector.git",
+      "state" : {
+        "revision" : "d6df3a8aa63ebd14e313c15ab77f012a362bd2d8",
+        "version" : "1.18.7"
       }
     },
     {
@@ -104,35 +96,17 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/sdk-banuba/BNBLips.git",
       "state" : {
-        "revision" : "ffb2c248e3520cbe0e8129893e6313df0de9d483",
-        "version" : "1.9.1-69-g431d04ab4a"
+        "revision" : "387b17bba6479f4af72ebae6aaedd0ee647620d8",
+        "version" : "1.18.7"
       }
     },
     {
-      "identity" : "bnbneurobeautymakeup",
+      "identity" : "bnbmakeup",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/sdk-banuba/BNBNeurobeautyMakeup.git",
+      "location" : "https://github.com/sdk-banuba/BNBMakeup.git",
       "state" : {
-        "revision" : "94a7aa484432095aee7463a04a8cef1f9f6f83ee",
-        "version" : "1.9.1-69-g431d04ab4a"
-      }
-    },
-    {
-      "identity" : "bnbocclusion",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/sdk-banuba/BNBOcclusion.git",
-      "state" : {
-        "revision" : "06a7ab22b208a914229eff88d089f7eccfad4aac",
-        "version" : "1.9.1-69-g431d04ab4a"
-      }
-    },
-    {
-      "identity" : "bnbposeestimation",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/sdk-banuba/BNBPoseEstimation.git",
-      "state" : {
-        "revision" : "d733d7f2115b1dd3c897a76ab64ae4c919a3b33b",
-        "version" : "1.9.1-69-g431d04ab4a"
+        "revision" : "b7a2bc60364939528abaed97c5b22e5778a413ba",
+        "version" : "1.18.7"
       }
     },
     {
@@ -140,8 +114,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/sdk-banuba/BNBScripting.git",
       "state" : {
-        "revision" : "2077e028a056d71c135389ea13609e11a41cf490",
-        "version" : "1.9.1-69-g431d04ab4a"
+        "revision" : "fe623184b5b11413cf169716abcb8222642516d6",
+        "version" : "1.18.7"
       }
     },
     {
@@ -149,8 +123,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/sdk-banuba/BNBSdkApi.git",
       "state" : {
-        "revision" : "62cdd9ed1d9c7a229417c1e19f64301bf5229fc8",
-        "version" : "1.9.1-69-g431d04ab4a"
+        "revision" : "e57e39fa66707e68004ec81ada8d7f0df4f83c9f",
+        "version" : "1.18.7"
       }
     },
     {
@@ -158,8 +132,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/sdk-banuba/BNBSdkCore.git",
       "state" : {
-        "revision" : "7aa05200e5299a9f37f6cb33056573bd69dcc435",
-        "version" : "1.9.1-69-g431d04ab4a"
+        "revision" : "fb409eb1fb3aa7b7fa1a678bcea16e74d330d14c",
+        "version" : "1.18.7"
       }
     },
     {
@@ -167,28 +141,19 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/sdk-banuba/BNBSkin.git",
       "state" : {
-        "revision" : "b88024acea7d6067e1463220a4016ef4f4bbff85",
-        "version" : "1.9.1-69-g431d04ab4a"
+        "revision" : "edb4b81914ba62c03b40ecdeda67d6fd59f9170e",
+        "version" : "1.18.7"
       }
     },
     {
-      "identity" : "bnbvisualclip",
+      "identity" : "bnbwrinkles",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/sdk-banuba/BNBVisualClip.git",
+      "location" : "https://github.com/sdk-banuba/BNBWrinkles.git",
       "state" : {
-        "revision" : "2263dd0bda5831e04cb7f0ab14f9b313b5d0bdbb",
-        "version" : "1.9.1-69-g431d04ab4a"
-      }
-    },
-    {
-      "identity" : "bnbwatch",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/sdk-banuba/BNBWatch.git",
-      "state" : {
-        "revision" : "ec2d80348efbab335696ff883775fdd3c2ee6126",
-        "version" : "1.9.1-69-g431d04ab4a"
+        "revision" : "7a4f4caf014b69ce02e406c46a5c39abb4c187f0",
+        "version" : "1.18.7"
       }
     }
   ],
-  "version" : 2
+  "version" : 3
 }
